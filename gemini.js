@@ -10,7 +10,7 @@ const interaction = await ai.interactions.create({
   model: "gemini-3.5-flash-lite",
   input: query,
 });
-return interaction.output_text
+return interaction.output_text   
 }
 
 
